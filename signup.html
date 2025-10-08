@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up Page</title>
+  <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+
+  <div class="signup-container">
+    <!-- Judul -->
+    <h1 class="signup-title">Hello!</h1>
+    <p class="signup-subtitle">Login to your account</p>
+
+    <!-- Form -->
+    <form class="signup-form">
+        <!-- Input Nama -->
+      <div class="form-group">
+        <label for="name" class="form-label">Name</label><br>
+        <input type="name" id="name" name="name" class="form-input" placeholder="name">
+      </div>
+
+      <!-- Input Email -->
+      <div class="form-group">
+        <label for="email" class="form-label">E-mail</label><br>
+        <input type="email" id="email" name="email" class="form-input" placeholder="E-mail">
+      </div>
+
+      <!-- Input Password -->
+      <div class="signup-group">
+        <label for="password" class="form-label">Password</label><br>
+        <input type="password" id="password" name="password" class="form-input" placeholder="Password">
+      </div>
+
+      <!-- Show Password -->
+      <div class="form-check">
+        <input type="checkbox" id="show-password" class="form-checkbox">
+        <label for="show-password" class="form-check-label">Show your password</label>
+      </div>
+
+      <!-- Tombol Login -->
+      <a href="landing.html" class="btn-signup">SIGN UP</a>
+    </form>
+
+    <!-- Footer -->
+    <p class="signup-footer">
+      Already have an account? <a href="login.html" class="link-create">Login</a>
+    </p>
+  </div>
+
+  <script src="signup.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('image/background-login.png') no-repeat center center/cover;
+}
+
+body {
+  opacity: 0;
+  transform: translateX(50px);
+  animation: slideIn 0.6s ease-out forwards;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+
+/* Container utama */
+.login-container {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 25px;
+  padding: 40px;
+  width: 450px; 
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+
+  /* Posisi */
+  position: relative;
+  left: -200px; /* geser ke kiri */
+}
+
+
+/* Judul */
+.login-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #5a00ff;
+  margin-bottom: 5px;
+}
+
+.login-subtitle {
+  font-size: 14px;
+  color: #000;
+  margin-bottom: 25px;
+}
+
+/* Input form */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 14px 18px;
+  border: none;
+  border-radius: 50px;
+  font-size: 15px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+  outline: none;
+}
+
+/* Checkbox */
+.form-check {
+  display: flex;
+  align-items: center;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.form-checkbox {
+  margin-right: 8px;
+}
+
+/* Tombol login */
+.btn-login {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(90deg, #6a00ff, #b300ff);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-login:hover {
+  opacity: 0.9;
+}
+
+/* Footer */
+.login-footer {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.login-footer .link-create {
+  color: #f39c12;
+  font-weight: 500;
+  text-decoration: none;
+}

@@ -1,0 +1,109 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('image/signup-background.png') no-repeat center center/cover;
+}
+
+body {
+  opacity: 0;
+  transform: translateY(50px);
+  animation: slideIn 0.6s ease-out forwards;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Container utama */
+.signup-container {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 25px;
+  padding: 40px;
+  width: 450px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  position: relative;
+  right: -200px; /* kalau mau sama posisi dengan login-container */
+}
+
+/* Judul */
+.signup-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #5a00ff;
+  margin-bottom: 5px;
+}
+
+.signup-subtitle {
+  font-size: 14px;
+  color: #000;
+  margin-bottom: 25px;
+}
+
+/* Input form */
+.form-group, .signup-group {
+  margin-bottom: 20px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 14px 18px;
+  border: none;
+  border-radius: 50px;
+  font-size: 15px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+  outline: none;
+}
+
+/* Checkbox */
+.form-check {
+  display: flex;
+  align-items: center;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.form-checkbox {
+  margin-right: 8px;
+}
+
+/* Tombol Sign Up */
+.btn-signup {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(90deg, #6a00ff, #b300ff);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-login:hover {
+  opacity: 0.9;
+}
+
+/* Footer */
+.signup-footer {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.signup-footer .link-create {
+  color: #f39c12;
+  font-weight: 500;
+  text-decoration: none;
+}

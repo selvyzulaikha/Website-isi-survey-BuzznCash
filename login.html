@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <div class="login-container">
+    <!-- Judul -->
+    <h1 class="login-title">Hello!</h1>
+    <p class="login-subtitle">Login to your account</p>
+
+    <!-- Form -->
+    <form class="login-form">
+      <!-- Input Email -->
+      <div class="form-group">
+        <label for="email" class="form-label">E-mail</label><br>
+        <input type="email" id="email" name="email" class="form-input" placeholder="E-mail">
+      </div>
+
+      <!-- Input Password -->
+      <div class="form-group">
+        <label for="password" class="form-label">Password</label><br>
+        <input type="password" id="password" name="password" class="form-input" placeholder="Password">
+      </div>
+
+      <!-- Show Password -->
+      <div class="form-check">
+        <input type="checkbox" id="show-password" class="form-checkbox">
+        <label for="show-password" class="form-check-label">Show your password</label>
+      </div>
+
+      <!-- Tombol Login -->
+      <a href="landing.html" class="btn-login">LOGIN</a>
+
+    </form>
+
+    <!-- Footer -->
+    <p class="login-footer">
+      Don’t have an account? <a href="signup.html" class="link-create">Create</a>
+    </p>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
